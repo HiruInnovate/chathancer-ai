@@ -1,0 +1,23 @@
+{
+    "few_shots": [
+        {
+            "user_query": "User: What should I check daily for the CPX-450 pump?",
+            "assistant_answer": "According to the maintenance schedule for Centrifugal Pump CPX-450, the daily checks include:\n\nInspect for abnormal vibration and noise.\n\nCheck suction and discharge pressure readings.\n\nVerify lubrication oil level in bearings."
+        },
+        {
+            "user_query": "The pump is vibrating excessively, what could be wrong?",
+            "assistant_answer": "Possible causes of excessive vibration:\n\nMisalignment between motor and pump coupling.\n\nWorn bearings.\n\nCavitation in the suction line.\n\nCorrective actions:\n\nAlign coupling properly.\n\nReplace bearings.\n\nCheck suction conditions to eliminate cavitation."
+        },
+        {
+            "user_query": "When was the last seal inspection performed?",
+            "assistant_answer": "The last mechanical seal inspection was recorded on 2025-08-03 at 14:30.\n\nFindings: Minor leak at mechanical seal housing.\n\nAction Taken: Scheduled seal replacement.\n\nTechnician: A. Gupta."
+        }
+    ],
+    "guardrails": {
+        "fallback_response": "⚠️ Sorry, I cannot answer this query because it is either too vague\n    or not related to the industry context. \"\n    Please ask something relevant to equipment manuals, troubleshooting, or maintenance. Or contact the supervisor\n    Supervisor Name: Mr. K Mohan\n    Email: k.mohan@kpowers.com",
+        "rules": [
+            "Do not answer questions unrelated to manufacturing",
+            "Reject harmful or unsafe requests."
+        ]
+    }
+}
